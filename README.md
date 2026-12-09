@@ -9,9 +9,9 @@ učilnice in rezervacije upravlja v Django adminu.
 
 | Član | Prispevek |
 |------|-----------|
-| Valentin Križaj | _(dopolni: kaj je naredil)_ |
-| Žiga Mav | _(dopolni: kaj je naredil)_ |
-| Luka Čibašek | _(dopolni: kaj je naredil)_ |
+| Valentin Križaj | Programer: Ustvaril in dizajniral celo stran |
+| Žiga Mav | Tester: Stestiral delovanje spletne strani in optimiziral |
+| Luka Čibašek | Zapisnikar in vodja: naredil zapisnik in povedal idejo |
 
 ## Namestitev in zagon
 
